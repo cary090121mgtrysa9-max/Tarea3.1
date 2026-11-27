@@ -1,0 +1,75 @@
+
+body {
+	font-family: Arial;
+	background-color: #eaf4fc;
+	margin: 0;
+	padding: 20px;
+}
+.contenido {
+	background-color: white;
+	width: 600px;
+	margin: 20px auto;
+	padding: 25px;
+	border: 1px solid #b8d5ed;
+	border-radius: 10px;
+}
+h1, h2 {
+	color: #568bb8;
+	text-align: center;
+}
+h3 {
+	color: #6b9bc2;
+}
+label {
+	color: #444;
+}
+input[type="text"], input[type="email"] {
+	width: 95%;
+	padding: 10px;
+	border: 1px solid #b8d5ed;
+	border-radius: 5px;
+}
+select {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #b8d5ed;
+	border-radius: 5px;
+}
+.opciones {
+	background-color: #f3f8fc;
+	padding: 15px;
+	border-radius: 8px;
+	line-height: 1.8;
+}
+.ayuda {
+	color: #777;
+	font-size: 13px;
+}
+button, .boton {
+	background-color: #78aeda;
+	color: white;
+	padding: 12px;
+	width: 100%;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	text-decoration: none;
+	text-align: center;
+	display: block;
+	box-sizing: border-box;
+}
+button:hover, .boton:hover {
+	background-color: #568bb8;
+}
+.resultado {
+	background-color: #f3f8fc;
+	padding: 15px;
+	border-radius: 8px;
+	margin-bottom: 15px;
+}
+.total {
+	background-color: #d9ebf9;
+	padding: 15px;
+	text-align: center;
+	border-radius: 8px;
+}
